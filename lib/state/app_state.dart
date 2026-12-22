@@ -154,18 +154,11 @@ class AppState extends ChangeNotifier {
     final header = '${book.teluguName} (${book.englishName}) ${verse.chapter}:${verse.verse}';
     switch (_readingMode) {
       case ReadingMode.teluguOnly:
-        return '$header
-${verse.teluguText}
-— పరిశుద్ధ గ్రంథము';
+        return '$header\n${verse.teluguText}\n— పరిశుద్ధ గ్రంథము';
       case ReadingMode.romanTeluguOnly:
-        return '$header
-${verse.romanText}
-— Parishuddha Grandham';
+        return '$header\n${verse.romanText}\n— Parishuddha Grandham';
       case ReadingMode.both:
-        return '$header
-${verse.teluguText}
-${verse.romanText}
-— పరిశుద్ధ గ్రంథము (Parishuddha Grandham)';
+        return '$header\n${verse.teluguText}\n${verse.romanText}\n— పరిశుద్ధ గ్రంథము (Parishuddha Grandham)';
     }
   }
 }
