@@ -178,14 +178,10 @@ class SettingsScreen extends StatelessWidget {
                       ),
                       SizedBox(height: 8),
                       Text(
-                        'పరిశుద్ధ గ్రంథము (Parishuddha Grandham)
-'
-                        'Text: Indian Revised Version (IRV) - Telugu (2019)
-'
-                        'Copyright © 2017, 2019 Bridge Connectivity Solutions Pvt. Ltd.
-'
-                        'Licensed under CC BY-SA 4.0 (eBible.org).
-'
+                        'పరిశుద్ధ గ్రంథము (Parishuddha Grandham)\n'
+                        'Text: Indian Revised Version (IRV) - Telugu (2019)\n'
+                        'Copyright © 2017, 2019 Bridge Connectivity Solutions Pvt. Ltd.\n'
+                        'Licensed under CC BY-SA 4.0 (eBible.org).\n'
                         'Roman Telugu transliteration generated programmatically for offline reading.',
                         style: TextStyle(fontSize: 12.5, height: 1.5),
                       ),
