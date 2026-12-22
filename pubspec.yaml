@@ -1,5 +1,5 @@
 name: parishuddha_grandham
-description: Parishuddha Grandham (పరిశుద్ధ గ్రంథము) - Complete Offline Telugu Bible with Telugu, Roman Telugu, and Both Together reading modes.
+description: Parisuddha Grandham (పరిశుద్ధ గ్రంథము) - Complete Offline Telugu Bible.
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -20,6 +20,12 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/app_icon.png"
 
 flutter:
   uses-material-design: true
