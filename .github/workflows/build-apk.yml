@@ -32,6 +32,7 @@ jobs:
             cp /tmp/AndroidManifest.xml.bak android/app/src/main/AndroidManifest.xml
           fi
           flutter pub get
+          dart run flutter_launcher_icons
           flutter build apk --release
           mkdir -p "$GITHUB_WORKSPACE/apk_out"
           cp build/app/outputs/flutter-apk/app-release.apk "$GITHUB_WORKSPACE/apk_out/parishuddha-grandham.apk"
